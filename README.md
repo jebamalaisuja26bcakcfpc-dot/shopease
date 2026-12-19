@@ -1,20 +1,53 @@
+# ShopEase – Online Shopping Application
 
-# React + Vite
+## About the Project
+ShopEase is a modern online shopping application developed using React and Vite. It aims to provide users with a simple and user-friendly shopping experience.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Objectives
+- Create a user-friendly shopping interface.
+- Display products in an organized way.
+- Provide a simple and attractive design.
+- Build a responsive shopping application.
 
-Currently, two official plugins are available:
+## Technologies Used
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Vite
+- Git and GitHub
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Structure
+- `public/` – Public assets and icons.
+- `src/` – Application source code.
+- `src/App.jsx` – Main React component.
+- `src/App.css` – Application styling.
+- `src/index.css` – Global styles.
 
-## React Compiler
+## Installation and Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/jebamalaisuja26bcakcfpc-dot/shopease.git
+   ```
 
-## Expanding the ESLint configuration
+2. Open the project folder:
+   ```bash
+   cd shopease
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-# shopease
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
+## Project Status
+Week 1 – Initial project setup completed.
+
+## Author
+A. Jeba Malai Suja
